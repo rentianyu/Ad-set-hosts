@@ -1,0 +1,52 @@
+查看文件大小
+4.0K	action_fish.sh
+0	adg_raw.adg
+4.8M	adguard
+4.2M	host
+4.5M	host.host
+6.3M	hosts
+12M	hosts6
+4.0K	info.txt
+17M	raw
+4.0K	README.md
+4.0K	rules.txt
+4.0K	white.list
+28K	white_del.list
+8.0K	xiaobeita
+
+一级文件行数：
+     122 action_fish.sh
+       0 adg_raw.adg
+  219885 adguard
+  219886 host
+  240872 host.host
+  219904 hosts
+  439808 hosts6
+      24 info.txt
+       0 raw
+      54 README.md
+      51 rules.txt
+      29 white.list
+     454 white_del.list
+       0 xiaobeita
+ 1341089 total
+
+二级文件行数：
+    8910 raw/11_optimized.adg
+    9915 raw/104_optimized.adg
+    3241 raw/1024_hosts.host
+    1738 raw/ad-wars.host
+  110311 raw/adaway.host
+   49298 raw/easylist.adg
+    4003 raw/edge_phone.host
+   10189 raw/filter_11_Mobile.adg
+   22112 raw/filter_224_Chinese.adg
+    1021 raw/ilpl.host
+  290399 raw/ios_rule_script.adg
+   14365 raw/iOSAdblock.host
+     707 raw/quarklist.host
+  105995 raw/StevenBlack.host
+     131 raw/xiaobeita.host
+    6428 raw/yhosts.host
+     131 xiaobeita/hosts
+  638894 total
